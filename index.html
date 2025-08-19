@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Erinnerungen</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Verknüpfe das Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Erinnerungen</h1>
+
+      <form id="reminderForm">
+        <textarea id="reminderText" placeholder="Was möchtest du nicht vergessen?" required></textarea>
+        <input id="reminderTime" type="datetime-local" required />
+        <button type="submit" class="primary">Hinzufügen</button>
+      </form>
+
+      <ul id="list"></ul>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
